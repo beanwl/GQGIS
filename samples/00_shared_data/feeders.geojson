@@ -1,0 +1,97 @@
+{
+  "type": "FeatureCollection",
+  "name": "feeders",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "feeder_id": "FD-101",
+        "voltage_kv": 69,
+        "customers": 2380,
+        "district": "North"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-95.995, 36.172],
+          [-95.988, 36.168],
+          [-95.978, 36.163]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feeder_id": "FD-204",
+        "voltage_kv": 34.5,
+        "customers": 1845,
+        "district": "West"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-96.012, 36.161],
+          [-96.002, 36.154],
+          [-95.991, 36.148]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feeder_id": "FD-318",
+        "voltage_kv": 13.8,
+        "customers": 1260,
+        "district": "Central"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-95.988, 36.151],
+          [-95.979, 36.146],
+          [-95.971, 36.139]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feeder_id": "FD-422",
+        "voltage_kv": 69,
+        "customers": 2740,
+        "district": "South"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-95.997, 36.141],
+          [-95.987, 36.135],
+          [-95.976, 36.129]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feeder_id": "FD-507",
+        "voltage_kv": 34.5,
+        "customers": 1525,
+        "district": "East"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-95.97, 36.164],
+          [-95.963, 36.157],
+          [-95.956, 36.15]
+        ]
+      }
+    }
+  ]
+}

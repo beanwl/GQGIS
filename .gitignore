@@ -1,0 +1,8 @@
+# Generated outputs
+samples/01_utility_outage_prioritization/outputs/
+samples/02_right_of_way_risk/outputs/
+samples/03_data_quality_audit/output/
+
+# Python cache
+__pycache__/
+*.pyc

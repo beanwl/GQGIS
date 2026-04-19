@@ -1,0 +1,90 @@
+{
+  "type": "FeatureCollection",
+  "name": "outages_last_30_days",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "incident_id": "OT-9001",
+        "duration_min": 47,
+        "customers_impacted": 182,
+        "cause": "vegetation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-95.989, 36.166]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "incident_id": "OT-9002",
+        "duration_min": 133,
+        "customers_impacted": 540,
+        "cause": "equipment_failure"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-95.999, 36.151]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "incident_id": "OT-9003",
+        "duration_min": 71,
+        "customers_impacted": 295,
+        "cause": "storm_wind"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-95.979, 36.142]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "incident_id": "OT-9004",
+        "duration_min": 23,
+        "customers_impacted": 96,
+        "cause": "animal_contact"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-95.962, 36.154]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "incident_id": "OT-9005",
+        "duration_min": 164,
+        "customers_impacted": 711,
+        "cause": "flooding"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-95.985, 36.132]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "incident_id": "OT-9006",
+        "duration_min": 38,
+        "customers_impacted": 151,
+        "cause": "vegetation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-95.973, 36.16]
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "type": "FeatureCollection",
+  "name": "row_segments",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "ROW-A1",
+        "line_kv": 138,
+        "inspection_cycle": "annual"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-96.008, 36.173],
+          [-95.995, 36.161],
+          [-95.982, 36.148]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "ROW-B2",
+        "line_kv": 69,
+        "inspection_cycle": "semiannual"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-95.989, 36.171],
+          [-95.976, 36.159],
+          [-95.964, 36.147]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "ROW-C3",
+        "line_kv": 69,
+        "inspection_cycle": "annual"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-95.999, 36.145],
+          [-95.986, 36.139],
+          [-95.971, 36.131]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "ROW-D4",
+        "line_kv": 34.5,
+        "inspection_cycle": "quarterly"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-95.974, 36.166],
+          [-95.963, 36.158],
+          [-95.95, 36.149]
+        ]
+      }
+    }
+  ]
+}

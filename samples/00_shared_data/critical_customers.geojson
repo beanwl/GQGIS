@@ -1,0 +1,77 @@
+{
+  "type": "FeatureCollection",
+  "name": "critical_customers",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "CR-001",
+        "name": "Hillcrest Medical Center",
+        "type": "Hospital",
+        "criticality": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-95.982, 36.155]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "CR-002",
+        "name": "Tulsa Public Safety Campus",
+        "type": "EmergencyOps",
+        "criticality": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-95.993, 36.147]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "CR-003",
+        "name": "North High School",
+        "type": "School",
+        "criticality": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-95.986, 36.169]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "CR-004",
+        "name": "Regional Water Treatment Plant",
+        "type": "WaterPlant",
+        "criticality": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-95.96, 36.153]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "site_id": "CR-005",
+        "name": "Data Center East",
+        "type": "DataCenter",
+        "criticality": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-95.968, 36.137]
+      }
+    }
+  ]
+}

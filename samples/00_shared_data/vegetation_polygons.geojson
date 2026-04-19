@@ -1,0 +1,92 @@
+{
+  "type": "FeatureCollection",
+  "name": "vegetation_polygons",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "veg_id": "VG-01",
+        "veg_density": 0.84,
+        "canopy_m": 14.2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-96.003, 36.166],
+            [-95.992, 36.166],
+            [-95.992, 36.156],
+            [-96.003, 36.156],
+            [-96.003, 36.166]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "veg_id": "VG-02",
+        "veg_density": 0.63,
+        "canopy_m": 10.7
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-95.985, 36.161],
+            [-95.973, 36.161],
+            [-95.973, 36.151],
+            [-95.985, 36.151],
+            [-95.985, 36.161]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "veg_id": "VG-03",
+        "veg_density": 0.91,
+        "canopy_m": 16.8
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-95.989, 36.145],
+            [-95.976, 36.145],
+            [-95.976, 36.133],
+            [-95.989, 36.133],
+            [-95.989, 36.145]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "veg_id": "VG-04",
+        "veg_density": 0.47,
+        "canopy_m": 8.3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-95.969, 36.158],
+            [-95.957, 36.158],
+            [-95.957, 36.147],
+            [-95.969, 36.147],
+            [-95.969, 36.158]
+          ]
+        ]
+      }
+    }
+  ]
+}
